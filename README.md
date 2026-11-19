@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ankit%20Kumar%20Prasad&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Android%20%E2%80%A2%20Spring%20Boot%20Backends%20%E2%80%A2%20Competitive%20Programming&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header&text=Android%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Competitive%20Programming&fontSize=20&fontColor=cbd5e1&fontAlignY=40&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Final-year+B.Tech+%40+BIT+Mesra;I+build+Android+apps+with+Jetpack+Compose;and+REST+backends+with+Spring+Boot;ICPC+Huawei+Challenge+%E2%80%94+129+%2F+34%2C000%2B+teams" alt="Typing SVG" /></a>
 
