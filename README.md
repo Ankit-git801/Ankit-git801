@@ -27,21 +27,39 @@
 | 📈 **SEBI TechSprint 2026** | Finalist |
 | ⚔️ **Codeforces** | Specialist, max rating 1558 |
 
+## 🌍 Open source
+
+- **[OpenRewrite](https://github.com/openrewrite/rewrite-static-analysis)** · [PR #1304](https://github.com/openrewrite/rewrite-static-analysis/pull/1304): contributed the `RemoveEmptyJavaDocDeprecatedTag` recipe (fixes #1169), which removes empty `@deprecated` Javadoc tags from `@Deprecated` code. It now ships in the `CodeCleanup` recipe set.
+
 ## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📋 [AttendWise](https://github.com/Ankit-git801/AttendWise)
-Native Android attendance tracker built with **Jetpack Compose + Room**.
-- 21-endpoint **JWT REST API** in Spring Boot, replacing Firebase
-- Offline-first sync in 2-3 s (pending-ops queue, last-write-wins)
-- 14 integration tests · 95% alarm reliability
+### 🤝 [Squad-Up](https://github.com/Ankit-git801/Squad-Up)
+Team-finder app: students join project squads in one tap or by QR scan.
+- **45-endpoint REST API** across 8 modules (Spring Boot + PostgreSQL)
+- Real-time squad chat over **STOMP/WebSocket** with JWT + per-subscribe membership checks
+- Explainable candidate ranking + LLM justifications with multi-provider failover
+- Per-user sliding-window rate limiting
 
-`Kotlin` `Compose` `Room` `Spring Boot` `JWT`
+`Kotlin` `Compose` `Spring Boot` `PostgreSQL` `WebSocket` `Docker`
 
 </td>
+<td width="50%" valign="top">
+
+### 📋 [AttendWise](https://github.com/Ankit-git801/AttendWise)
+Offline-first Android attendance tracker with **50+ active users**.
+- 21-endpoint **JWT REST API** in Spring Boot + MongoDB, replacing Firebase
+- Two-way sync: Room pending-ops queue replayed on reconnect, Mutex-serialised
+- 14 integration tests · 95% notification reliability
+
+`Kotlin` `Compose` `Room` `Spring Boot` `MongoDB`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📸 [SnapStudy](https://github.com/Ankit-git801/SnapStudy)
@@ -53,8 +71,6 @@ Android app that turns photos of lecture notes into study guides with the **Gemi
 `Kotlin` `Android` `Gemini API`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💳 [Cardrail](https://github.com/Ankit-git801/cardrail) *(co-built)*
@@ -66,25 +82,15 @@ Card payment switch in **Java 21 / Spring Boot**.
 `Java 21` `Spring Boot` `Kafka`
 
 </td>
-<td width="50%" valign="top">
-
-### 🧩 [NeetCode submissions](https://github.com/Ankit-git801/neetcode-submissions)
-My solutions to the NeetCode problem set, written in **C++**.
-
-<br/>
-
-**More Android builds:** [Mini Grocery Delivery App](https://github.com/Ankit-git801/Mini-Grocery-Delivery-App) · [Text Editor](https://github.com/Ankit-git801/Text-Editor)
-
-`C++` `DSA` `Kotlin`
-
-</td>
 </tr>
 </table>
+
+**Also:** [NeetCode submissions (C++)](https://github.com/Ankit-git801/neetcode-submissions) · [Mini Grocery Delivery App](https://github.com/Ankit-git801/Mini-Grocery-Delivery-App) · [Text Editor](https://github.com/Ankit-git801/Text-Editor)
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,cpp,java,androidstudio,spring,mysql,postgres,kafka,firebase,git,github,postman&perline=12" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=kotlin,cpp,java,androidstudio,spring,postgres,mongodb,docker,kafka,git,github,postman&perline=12" alt="Tech stack"/>
 </p>
 
 <p align="center">
