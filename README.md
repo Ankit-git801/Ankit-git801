@@ -31,6 +31,8 @@
 
 - **[OpenRewrite](https://github.com/openrewrite/rewrite-static-analysis)** · [PR #1304](https://github.com/openrewrite/rewrite-static-analysis/pull/1304): contributed the `RemoveEmptyJavaDocDeprecatedTag` recipe (fixes #1169), which removes empty `@deprecated` Javadoc tags from `@Deprecated` code. It now ships in the `CodeCleanup` recipe set.
 
+- **[OpenTelemetry Kotlin](https://github.com/open-telemetry/opentelemetry-kotlin)** (CNCF) · [PR #1779](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1779): made resource creation drop attributes with empty keys, as the OpenTelemetry spec requires, and log an API-misuse warning (fixes #1676). Reviewed and merged by a maintainer.
+
 ## 🚀 Featured projects
 
 <table>
